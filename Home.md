@@ -24,7 +24,7 @@ GET /api/housewares
 
 ###### Example response
 
-```json
+```jsonc
 [
   {
     "id": "antique_bed",
@@ -79,7 +79,7 @@ GET /api/housewares/antique_chair
 
 ###### Example response
 
-```json
+```jsonc
 {
   "id": "antique_chair",
   "category": "Chair",
@@ -120,7 +120,7 @@ POST /api/housewares/
 
 ###### Example request body
 
-```json
+```jsonc
 {
   "id": "happychair",
   "category": "Chair",
@@ -130,7 +130,7 @@ POST /api/housewares/
 
 ###### Example response
 
-```json
+```jsonc
 {
   "id": "happychair",
   "category": "Chair",
@@ -179,7 +179,7 @@ PATCH /api/housewares/antique_chair
 
 ###### Example request body
 
-```json
+```jsonc
 {
   "sellPrice": 5000
 }
@@ -187,7 +187,7 @@ PATCH /api/housewares/antique_chair
 
 ###### Example response
 
-```json
+```jsonc
 {
   "id": "antique_chair",
   "category": "Chair",
@@ -268,7 +268,7 @@ GET /api/inventory
 
 ###### Example response
 
-```json
+```jsonc
 [
   {
     "itemId": "antique_bed",
@@ -312,7 +312,7 @@ GET /api/inventory/antique_chair
 
 ###### Example response
 
-```json
+```jsonc
 {
   "itemId": "antique_chair",
   "quantity": 1,
@@ -348,7 +348,7 @@ POST /api/inventory/
 
 ###### Example request body
 
-```json
+```jsonc
 {
   "itemId": "happychair",
   "quantity": 10
@@ -357,7 +357,7 @@ POST /api/inventory/
 
 ###### Example response
 
-```json
+```jsonc
 {
   "itemId": "happychair",
   "quantity": 10,
@@ -396,7 +396,7 @@ PATCH /api/inventory/antique_chair
 
 ###### Example request body
 
-```json
+```jsonc
 {
   "quantity": 9,
 }
@@ -404,7 +404,7 @@ PATCH /api/inventory/antique_chair
 
 ###### Example response
 
-```json
+```jsonc
 {
   "id": "antique_chair",
   "quantity": 9,
